@@ -1,0 +1,26 @@
+Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("div:has-text('INR')").last
+    - locator resolved to <div dir="auto" class="css-76zvg2 r-jwli3a r-1enofrn">Children between the ages of 5 and 12 travelling …</div>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div dir="auto" class="css-76zvg2 css-bfa6kz r-1862ga2 r-1gkfh8e r-icoktb">Return Date</div> from <div id="react-root">…</div> subtree intercepts pointer events
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div dir="auto" class="css-76zvg2 css-bfa6kz r-1862ga2 r-1gkfh8e r-icoktb">Return Date</div> from <div id="react-root">…</div> subtree intercepts pointer events
+    - retrying click action
+      - waiting 100ms
+    55 × waiting for element to be visible, enabled and stable
+       - element is visible, enabled and stable
+       - scrolling into view if needed
+       - done scrolling
+       - <div dir="auto" class="css-76zvg2 css-bfa6kz r-1862ga2 r-1gkfh8e r-icoktb">Return Date</div> from <div id="react-root">…</div> subtree intercepts pointer events
+     - retrying click action
+       - waiting 500ms

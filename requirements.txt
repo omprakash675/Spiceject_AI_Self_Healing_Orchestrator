@@ -1,0 +1,7 @@
+playwright==1.42.0
+behave==1.2.6
+allure-behave==2.13.2
+configparser==6.0.1
+openai>=1.30.0
+beautifulsoup4==4.12.3
+lxml==5.2.1

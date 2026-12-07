@@ -1,0 +1,27 @@
+
+================================================================================
+[AGENTIC CHAIN-OF-THOUGHT SELF-HEALING REPORT] (7.06s)
+================================================================================
+  User Intent      : Click Continue button on the Passenger Traveller Information page
+  Broken Locator   : div[data-testid='traveller-info-continue-cta']
+  ------------------------------------------------------------------------------
+  [Step 1 - Intent Deconstruction]
+    Click the Continue button on the Passenger Traveller Information page.
+
+  [Step 2 - Failure Root Cause]
+    The broken locator 'div[data-testid="traveller-info-continue-cta"]' resolved to an element that is outside of the viewport, indicating a potential issue with visibility or positioning.
+
+  [Step 3 - Live DOM Localization]
+    The live DOM contains a matching element with the same data-testid 'traveller-info-continue-cta' that is visible and clickable.
+
+  [Step 4 - Candidate Evaluation]
+      * [Tier 1 | Score: 0.95] div[data-testid='traveller-info-continue-cta'] -> This selector is stable as it uses a data-testid attribute, which is less likely to change.
+      * [Tier 4 | Score: 0.85] div:has-text('Continue') -> This selector uses text content, which can be less stable if the text changes.
+      * [Tier 3 | Score: 0.8] div[data-testid='traveller-info-continue-cta'] div -> This selector is scoped to the child div, which may be more stable than using dynamic classes.
+
+  [Step 5 - Final Verification]
+    The chosen selector 'div[data-testid="traveller-info-continue-cta"]' is stable and avoids dynamic CSS hashes, making it suitable for use in page.locator().
+  ------------------------------------------------------------------------------
+  [PRIMARY HEALED SELECTOR] : div[data-testid='traveller-info-continue-cta'] (Confidence: 0.95)
+  [FALLBACK SELECTORS]      : ["div:has-text('Continue')"]
+================================================================================

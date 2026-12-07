@@ -1,0 +1,27 @@
+
+================================================================================
+[AGENTIC CHAIN-OF-THOUGHT SELF-HEALING REPORT] (12.16s)
+================================================================================
+  User Intent      : Click the 'Round Trip' radio button on the flight search widget
+  Broken Locator   : div[data-testid='BROKEN-round-trip-radio-btn']
+  ------------------------------------------------------------------------------
+  [Step 1 - Intent Deconstruction]
+    Click the 'Round Trip' radio button on the flight search widget.
+
+  [Step 2 - Failure Root Cause]
+    The broken locator 'div[data-testid="BROKEN-round-trip-radio-btn"]' does not match any element in the live DOM. The correct element has a data-testid of 'round-trip-radio-button'.
+
+  [Step 3 - Live DOM Localization]
+    The matching element in the sanitized DOM is <div class="css-1dbjc4n r-1awozwy r-1loqt21 r-18u37iz" data-focusable="true" data-testid="round-trip-radio-button">.
+
+  [Step 4 - Candidate Evaluation]
+      * [Tier 1 | Score: 0.95] [data-testid='round-trip-radio-button'] -> This selector uses a stable data-testid attribute that is unlikely to change.
+      * [Tier 3 | Score: 0.9] div[data-testid='round-trip-radio-button'] -> This selector is scoped to the div element with the data-testid, providing a more specific context.
+      * [Tier 4 | Score: 0.85] div:has-text('round trip') -> This selector relies on the visible text, which may change but is currently stable.
+
+  [Step 5 - Final Verification]
+    The chosen selector '[data-testid="round-trip-radio-button"]' avoids dynamic CSS hashes and works in page.locator().
+  ------------------------------------------------------------------------------
+  [PRIMARY HEALED SELECTOR] : [data-testid='round-trip-radio-button'] (Confidence: 0.95)
+  [FALLBACK SELECTORS]      : ["div[data-testid='round-trip-radio-button']", "div:has-text('round trip')"]
+================================================================================

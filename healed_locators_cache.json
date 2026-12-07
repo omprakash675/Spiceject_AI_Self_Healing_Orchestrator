@@ -1,0 +1,73 @@
+{
+    "div[data-testid='BROKEN-round-trip-radio-btn']": {
+        "primary_selector": "[data-testid='round-trip-radio-button']",
+        "fallback_selectors": [
+            "div[data-testid='round-trip-radio-button']",
+            "div:has-text('round trip')"
+        ],
+        "confidence_score": 0.95,
+        "page_url": "https://www.spicejet.com/",
+        "timestamp": "2026-09-29 14:45:08",
+        "chain_of_thought": {
+            "step_1_intent_deconstruction": "Click the 'Round Trip' radio button on the flight search widget.",
+            "step_2_failure_root_cause": "The broken locator 'div[data-testid=\"BROKEN-round-trip-radio-btn\"]' does not match any element in the live DOM. The correct element has a data-testid of 'round-trip-radio-button'.",
+            "step_3_dom_localization": "The matching element in the sanitized DOM is <div class=\"css-1dbjc4n r-1awozwy r-1loqt21 r-18u37iz\" data-focusable=\"true\" data-testid=\"round-trip-radio-button\">.",
+            "step_4_candidate_evaluation": [
+                {
+                    "selector": "[data-testid='round-trip-radio-button']",
+                    "strategy": "Tier 1",
+                    "stability_score": 0.95,
+                    "reason": "This selector uses a stable data-testid attribute that is unlikely to change."
+                },
+                {
+                    "selector": "div[data-testid='round-trip-radio-button']",
+                    "strategy": "Tier 3",
+                    "stability_score": 0.9,
+                    "reason": "This selector is scoped to the div element with the data-testid, providing a more specific context."
+                },
+                {
+                    "selector": "div:has-text('round trip')",
+                    "strategy": "Tier 4",
+                    "stability_score": 0.85,
+                    "reason": "This selector relies on the visible text, which may change but is currently stable."
+                }
+            ],
+            "step_5_final_verification": "The chosen selector '[data-testid=\"round-trip-radio-button\"]' avoids dynamic CSS hashes and works in page.locator()."
+        }
+    },
+    "div[data-testid='traveller-info-continue-cta']": {
+        "primary_selector": "div[data-testid='traveller-info-continue-cta']",
+        "fallback_selectors": [
+            "div:has-text('Continue')"
+        ],
+        "confidence_score": 0.95,
+        "page_url": "https://www.spicejet.com/booking",
+        "timestamp": "2026-09-29 15:20:10",
+        "chain_of_thought": {
+            "step_1_intent_deconstruction": "Click the Continue button on the Passenger Traveller Information page.",
+            "step_2_failure_root_cause": "The broken locator 'div[data-testid=\"traveller-info-continue-cta\"]' resolved to an element that is outside of the viewport, indicating a potential issue with visibility or positioning.",
+            "step_3_dom_localization": "The live DOM contains a matching element with the same data-testid 'traveller-info-continue-cta' that is visible and clickable.",
+            "step_4_candidate_evaluation": [
+                {
+                    "selector": "div[data-testid='traveller-info-continue-cta']",
+                    "strategy": "Tier 1",
+                    "stability_score": 0.95,
+                    "reason": "This selector is stable as it uses a data-testid attribute, which is less likely to change."
+                },
+                {
+                    "selector": "div:has-text('Continue')",
+                    "strategy": "Tier 4",
+                    "stability_score": 0.85,
+                    "reason": "This selector uses text content, which can be less stable if the text changes."
+                },
+                {
+                    "selector": "div[data-testid='traveller-info-continue-cta'] div",
+                    "strategy": "Tier 3",
+                    "stability_score": 0.8,
+                    "reason": "This selector is scoped to the child div, which may be more stable than using dynamic classes."
+                }
+            ],
+            "step_5_final_verification": "The chosen selector 'div[data-testid=\"traveller-info-continue-cta\"]' is stable and avoids dynamic CSS hashes, making it suitable for use in page.locator()."
+        }
+    }
+}
